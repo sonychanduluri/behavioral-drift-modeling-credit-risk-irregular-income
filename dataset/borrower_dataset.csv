@@ -1,0 +1,11 @@
+age,monthly_income,monthly_expenses,employment_years,income_stability_score,essential_spending_ratio,spending_volatility,payment_history_score,total_loans,behavioral_drift_score,credit_inquiries,marital_status,employment_status,education,risk_category
+58,132122,124669,27.886563,0.777054,0.569758,0.542461,0.707838,3,0.714441,2,married,business,bachelors,MIDDLE_RISK
+40,117726,117657,14.271766,0.662554,0.410599,0.257855,0.719469,4,0.284174,1,single,salaried,high_school,LOW_RISK
+26,104364,142321,19.123573,0.748482,0.883442,0.765069,0.516156,6,0.140342,10,single,salaried,bachelors,HIGH_RISK
+55,96767,112183,23.024875,0.508112,0.547427,0.137167,0.875837,8,0.458413,2,married,salaried,masters,LOW_RISK
+47,80809,134772,9.679644,0.685175,0.646643,0.611306,0.602884,1,0.730735,2,divorced,business,diploma,MIDDLE_RISK
+57,47857,106117,0.096292,0.776257,0.543939,0.417602,0.827247,1,0.689421,1,widowed,self_employed,masters,LOW_RISK
+56,181914,45908,19.332537,0.755329,0.558325,0.500313,0.696253,1,0.540114,0,married,business,diploma,LOW_RISK
+62,56980,105765,8.081897,0.427063,0.723151,0.189871,0.763361,4,0.415537,6,married,business,masters,LOW_RISK
+26,193621,144493,14.622165,0.793066,0.435804,0.624279,0.502147,2,0.296205,4,single,unemployed,bachelors,HIGH_RISK
+38,151633,38249,23.593438,0.476992,0.826251,0.551467,0.823781,3,0.430177,8,single,business,masters,MIDDLE_RISK
